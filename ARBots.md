@@ -3,10 +3,10 @@
 A mixed reality game where you drive around a real robot and shoot virtual enemies. 
 
 ## Tool sets
-** Unity3D Personal (for developing the game)
-** ARToolKit (for tracking markers)
-** Android SDK (for building Android app)
-** Teensy (for the robot)
+* Unity3D Personal (for developing the game)
+* ARToolKit (for tracking markers)
+* Android SDK (for building Android app)
+* Teensy (for the robot)
 
 ## Components
 
