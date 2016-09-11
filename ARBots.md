@@ -16,6 +16,6 @@ A mixed reality game where you drive around a real robot and shoot virtual enemi
  * Track pad direct drive -> autonomic navigation to a specific location.
 2. Tracking
  * Provide the gameplay component the locations and orientations of the robot and the arena.
-Gameplay
-3. Implement the mechanics of the shooting game (i.e. generate virtual enemies and detect if the "bullets" collide with the enemies).
+3. Gameplay
+ * Implement the mechanics of the shooting game (i.e. generate virtual enemies and detect if the "bullets" collide with the enemies).
  * Create visually appealing virtual weapons, environment and characters.
